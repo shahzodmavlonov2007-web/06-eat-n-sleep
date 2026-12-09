@@ -21,6 +21,6 @@ const initialFriends = [
 
 export default function App() {
   return <div>
-    salom
+    Hello React!
   </div>
 }
